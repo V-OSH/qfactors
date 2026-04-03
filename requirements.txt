@@ -1,0 +1,7 @@
+statsmodels
+pandas
+numpy
+matplotlib
+pyarrow
+tqdm
+seaborn
